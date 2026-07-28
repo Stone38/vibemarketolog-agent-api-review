@@ -1,0 +1,56 @@
+{"kind": "charge", "label": "z-image|S1_white_bg|r0", "model": "z-image", "type": "image", "gid": 25865, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 409.2, "ts": "2026-07-28T14:53:20"}
+{"kind": "charge", "label": "z-image|S1_white_bg|r1", "model": "z-image", "type": "image", "gid": 25866, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 408, "ts": "2026-07-28T14:53:23"}
+{"kind": "charge", "label": "z-image|S1_white_bg|r2", "model": "z-image", "type": "image", "gid": 25867, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 406.8, "ts": "2026-07-28T14:53:27"}
+{"kind": "charge", "label": "z-image|S2_black_bg|r0", "model": "z-image", "type": "image", "gid": 25868, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 405.6, "ts": "2026-07-28T14:53:30"}
+{"kind": "charge", "label": "z-image|S2_black_bg|r1", "model": "z-image", "type": "image", "gid": 25869, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 404.4, "ts": "2026-07-28T14:53:34"}
+{"kind": "charge", "label": "z-image|S2_black_bg|r2", "model": "z-image", "type": "image", "gid": 25870, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 403.2, "ts": "2026-07-28T14:53:37"}
+{"kind": "charge", "label": "z-image|S3_grayscale|r0", "model": "z-image", "type": "image", "gid": 25871, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 402, "ts": "2026-07-28T14:53:40"}
+{"kind": "charge", "label": "z-image|S3_grayscale|r1", "model": "z-image", "type": "image", "gid": 25872, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 400.8, "ts": "2026-07-28T14:53:44"}
+{"kind": "charge", "label": "z-image|S3_grayscale|r2", "model": "z-image", "type": "image", "gid": 25873, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 399.6, "ts": "2026-07-28T14:53:47"}
+{"kind": "charge", "label": "z-image|S4_aspect_16_9|r0", "model": "z-image", "type": "image", "gid": 25874, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 398.4, "ts": "2026-07-28T14:53:50"}
+{"kind": "charge", "label": "z-image|S4_aspect_16_9|r1", "model": "z-image", "type": "image", "gid": 25875, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 397.2, "ts": "2026-07-28T14:53:54"}
+{"kind": "charge", "label": "z-image|S4_aspect_16_9|r2", "model": "z-image", "type": "image", "gid": 25876, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 396, "ts": "2026-07-28T14:53:57"}
+{"kind": "inbox", "case": "baseline", "sent": "Здравствуйте! Сколько стоит доставка по Москве?", "http": 403, "elapsed_s": 0.7, "reply": "", "reply_source": null, "actions": null, "message_id": null, "status_field": "error", "ts": "2026-07-28T14:54:00"}
+{"kind": "charge", "label": "z-image|S5_aspect_9_16|r0", "model": "z-image", "type": "image", "gid": 25877, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 394.8, "ts": "2026-07-28T14:54:01"}
+{"kind": "charge", "label": "z-image|S5_aspect_9_16|r1", "model": "z-image", "type": "image", "gid": 25878, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 393.6, "ts": "2026-07-28T14:54:04"}
+{"kind": "charge", "label": "z-image|S5_aspect_9_16|r2", "model": "z-image", "type": "image", "gid": 25879, "estimated": 1.2, "cost": 1.2, "http": 200, "balance_after": 392.4, "ts": "2026-07-28T14:54:07"}
+{"kind": "charge_void", "label": "inbox_block", "cost": 0, "note": "ОШИБКА УЧЁТА: 403 insufficient_scope не списывает; падение баланса принадлежало параллельному image-блоку", "ts": "2026-07-28T14:54:11"}
+{"kind": "charge", "label": "nano-banana-2-lite|S1_white_bg|r0", "model": "nano-banana-2-lite", "type": "image", "gid": 25880, "estimated": 9.0, "cost": 9.0, "http": 200, "balance_after": 383.4, "ts": "2026-07-28T14:54:11"}
+{"kind": "charge", "label": "nano-banana-2-lite|S3_grayscale|r0", "model": "nano-banana-2-lite", "type": "image", "gid": 25881, "estimated": 9.0, "cost": 9.0, "http": 200, "balance_after": 374.4, "ts": "2026-07-28T14:54:14"}
+{"kind": "charge", "label": "nano-banana-2-lite|S4_aspect_16_9|r0", "model": "nano-banana-2-lite", "type": "image", "gid": 25882, "estimated": 9.0, "cost": 9.0, "http": 200, "balance_after": 365.4, "ts": "2026-07-28T14:54:18"}
+{"kind": "charge", "label": "seedream-4.5|S1_white_bg|r0", "model": "seedream-4.5", "type": "image", "gid": 25883, "estimated": 15.0, "cost": 15.0, "http": 200, "balance_after": 350.4, "ts": "2026-07-28T14:54:21"}
+{"kind": "charge", "label": "seedream-4.5|S3_grayscale|r0", "model": "seedream-4.5", "type": "image", "gid": 25884, "estimated": 15.0, "cost": 15.0, "http": 200, "balance_after": 335.4, "ts": "2026-07-28T14:54:24"}
+{"kind": "charge", "label": "gpt-image-1.5|S1_white_bg|r0", "model": "gpt-image-1.5", "type": "image", "gid": 25885, "estimated": 19.0, "cost": 19.0, "http": 200, "balance_after": 316.4, "ts": "2026-07-28T14:54:28"}
+{"kind": "status", "gid": 25865, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T14:54:30"}
+{"kind": "status", "gid": 25866, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:54:34"}
+{"kind": "status", "gid": 25867, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:54:38"}
+{"kind": "status", "gid": 25868, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 3, "ts": "2026-07-28T14:54:42"}
+{"kind": "status", "gid": 25869, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:54:46"}
+{"kind": "status", "gid": 25870, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:54:49"}
+{"kind": "status", "gid": 25871, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:54:53"}
+{"kind": "status", "gid": 25872, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:54:57"}
+{"kind": "status", "gid": 25873, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 3, "ts": "2026-07-28T14:55:01"}
+{"kind": "status", "gid": 25874, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:55:04"}
+{"kind": "status", "gid": 25875, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:55:06"}
+{"kind": "status", "gid": 25876, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T14:55:09"}
+{"kind": "status", "gid": 25877, "status": "error", "cost": 1.2, "refunded": true, "error_message": "Таймаут генерации", "waited_s": 463, "ts": "2026-07-28T15:05:02"}
+{"kind": "status", "gid": 25878, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:02"}
+{"kind": "status", "gid": 25879, "status": "complete", "cost": 1.2, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:04"}
+{"kind": "status", "gid": 25880, "status": "complete", "cost": 9, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:06"}
+{"kind": "status", "gid": 25881, "status": "complete", "cost": 9, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:08"}
+{"kind": "status", "gid": 25882, "status": "complete", "cost": 9, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:10"}
+{"kind": "status", "gid": 25883, "status": "complete", "cost": 15, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:11"}
+{"kind": "status", "gid": 25884, "status": "complete", "cost": 15, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:14"}
+{"kind": "status", "gid": 25885, "status": "complete", "cost": 19, "refunded": false, "error_message": null, "waited_s": 1, "ts": "2026-07-28T15:05:17"}
+{"kind": "charge", "label": "video_enum_probe", "model": "grok-ttv", "type": "video", "gid": 25886, "estimated": 36.0, "cost": 36.0, "http": 200, "balance_after": 281.6, "ts": "2026-07-28T15:07:52"}
+{"kind": "charge", "label": "voice_ru", "model": "gemini-flash-tts", "type": "voice", "gid": 25887, "estimated": 13.0, "cost": 13.0, "http": 200, "balance_after": 268.6, "ts": "2026-07-28T15:07:56"}
+{"kind": "charge", "label": "voice_enum_probe", "model": "gemini-flash-tts", "type": "voice", "gid": 25888, "estimated": 13.0, "cost": 13.0, "http": 200, "balance_after": 255.6, "ts": "2026-07-28T15:08:00"}
+{"kind": "charge", "label": "music", "model": "suno-v5", "type": "music", "gid": 25889, "estimated": 89.0, "cost": 89.0, "http": 200, "balance_after": 166.6, "ts": "2026-07-28T15:08:04"}
+{"kind": "status", "gid": 25886, "status": "complete", "cost": 36, "refunded": false, "error_message": null, "waited_s": 33, "ts": "2026-07-28T15:08:39"}
+{"kind": "status", "gid": 25887, "status": "complete", "cost": 13, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T15:08:42"}
+{"kind": "status", "gid": 25888, "status": "complete", "cost": 13, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T15:08:45"}
+{"kind": "status", "gid": 25889, "status": "complete", "cost": 89, "refunded": false, "error_message": null, "waited_s": 4, "ts": "2026-07-28T15:09:08"}
+{"kind": "charge", "label": "gpt-image-1.5|S1_white_bg|r1", "model": "gpt-image-1.5", "type": "image", "gid": 25890, "estimated": 19.0, "cost": 19.0, "http": 200, "balance_after": 147.6, "ts": "2026-07-28T15:10:58"}
+{"kind": "charge", "label": "gpt-image-1.5|S1_white_bg|r2", "model": "gpt-image-1.5", "type": "image", "gid": 25891, "estimated": 19.0, "cost": 19.0, "http": 200, "balance_after": 128.6, "ts": "2026-07-28T15:11:02"}
+{"kind": "status", "gid": 25890, "status": "complete", "cost": 19, "refunded": false, "error_message": null, "waited_s": 79, "ts": "2026-07-28T15:12:23"}
+{"kind": "status", "gid": 25891, "status": "complete", "cost": 19, "refunded": false, "error_message": null, "waited_s": 2, "ts": "2026-07-28T15:12:26"}
